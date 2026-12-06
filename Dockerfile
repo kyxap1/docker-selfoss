@@ -10,8 +10,8 @@ LABEL org.opencontainers.image.title="kyxap/selfoss"
 LABEL org.opencontainers.image.url="https://github.com/kyxap1/docker-selfoss"
 
 ARG PHP=84
-ARG VERSION=2.19
-ARG SHA256_HASH="e49c4750e9723277963ca699b602f09f9148e2b9f258fce6b14429498af0e4fc"
+ARG VERSION=2.20-daa16d9
+ARG SHA256_HASH="5e7c25e49c686397dd61538287361a2cf90aff6f6a03c34756b5e35d12be9b04"
 
 ENV GID=991 UID=991 CRON_PERIOD=15m UPLOAD_MAX_SIZE=25M LOG_TO_STDOUT=false MEMORY_LIMIT=128M
 

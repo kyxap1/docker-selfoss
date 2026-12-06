@@ -1,6 +1,6 @@
 # docker-selfoss
 
-[selfoss](https://selfoss.aditu.de/) 2.19 on Alpine with nginx, php-fpm and s6.
+[selfoss](https://selfoss.aditu.de/) 2.20-dev (pinned master build `2.20-daa16d9`) on Alpine with nginx, php-fpm and s6.
 Derived from [radek-sprta/docker-selfoss](https://gitlab.com/radek-sprta/docker-selfoss),
 which is pinned to Alpine 3.16 and PHP 8.0.
 
@@ -24,7 +24,8 @@ architecture, so x86_64 can be ahead of arm64.
 
 Tested with selfoss 2.19: 8.3 and 8.4 work. 8.5 breaks sources that use the fulltext
 spout (`tidy_repair_string(): ... option "input-encoding" does not accept ...`).
-selfoss 2.19 is the last release; 2.20 is unreleased and requires PHP 8.2+.
+selfoss 2.19 is the last release, so the image pins a master build from Cloudsmith
+(`fossar/selfoss-git`) by version and SHA256; 2.20 requires PHP 8.2+.
 
 ## Test
 
